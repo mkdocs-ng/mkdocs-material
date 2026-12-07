@@ -7,13 +7,14 @@ indexes, [post slugs], configurable [pagination] and more.
 
 ---
 
-__Check out our [blog], which is created with the new [built-in blog plugin]!__
+__Check out the [Material for MkDocs blog][blog], which is created with the
+[built-in blog plugin]!__
 
   [archive]: ../plugins/blog.md#archive
   [category]: ../plugins/blog.md#categories
   [post slugs]: ../plugins/blog.md#config.post_url_format
   [pagination]: ../plugins/blog.md#pagination
-  [blog]: ../blog/index.md
+  [blog]: https://squidfunk.github.io/mkdocs-material/blog/
 
 ## Configuration
 

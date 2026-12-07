@@ -4,6 +4,9 @@
   "description": "Material for MkDocs, maintained for MkDocs NG",
   "keywords": [
     "mkdocs",
+    "mkdocs-ng",
+    "mkdocs-material",
+    "material for mkdocs",
     "documentation",
     "theme"
   ],

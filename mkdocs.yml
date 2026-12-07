@@ -91,11 +91,11 @@ theme:
 
 # Plugins
 plugins:
-  - blog
   - search:
       separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
   - minify:
       minify_html: true
+  - llms_txt
 
 # Hooks
 hooks:
@@ -266,5 +266,3 @@ nav:
       - Asking a question: https://github.com/mkdocs-ng/mkdocs-material/discussions
     - Guides:
       - Creating a reproduction: guides/creating-a-reproduction.md
-  - Blog:
-    - blog/index.md
