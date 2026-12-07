@@ -91,11 +91,41 @@ theme:
 
 # Plugins
 plugins:
-  - blog
   - search:
       separator: '[\s\u200b\-_,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;|(?!\b)(?=[A-Z][a-z])'
   - minify:
       minify_html: true
+  - llms_txt
+  # The blog posts were written by the Material for MkDocs team before this
+  # fork. They now live only on upstream's site; old links go there.
+  - redirects:
+      redirect_maps:
+        blog/index.md: https://squidfunk.github.io/mkdocs-material/blog/
+        blog/2023/11/30/adding-a-badge-to-your-project.md: https://squidfunk.github.io/mkdocs-material/blog/2023/11/30/adding-a-badge-to-your-project/
+        blog/2022/09/12/blog-support-just-landed.md: https://squidfunk.github.io/mkdocs-material/blog/2022/09/12/blog-support-just-landed/
+        blog/2022/05/05/chinese-search-support.md: https://squidfunk.github.io/mkdocs-material/blog/2022/05/05/chinese-search-support/
+        blog/2021/09/26/excluding-content-from-search.md: https://squidfunk.github.io/mkdocs-material/blog/2021/09/26/excluding-content-from-search/
+        blog/2023/09/22/using-git-sparse-checkout-for-faster-documentation-builds.md: https://squidfunk.github.io/mkdocs-material/blog/2023/09/22/using-git-sparse-checkout-for-faster-documentation-builds/
+        blog/2025/11/18/goodbye-github-discussions.md: https://squidfunk.github.io/mkdocs-material/blog/2025/11/18/goodbye-github-discussions/
+        blog/2025/11/11/insiders-now-free-for-everyone.md: https://squidfunk.github.io/mkdocs-material/blog/2025/11/11/insiders-now-free-for-everyone/
+        blog/2026/02/18/mkdocs-2.0.md: https://squidfunk.github.io/mkdocs-material/blog/2026/02/18/mkdocs-2.0/
+        blog/2021/09/13/search-better-faster-smaller.md: https://squidfunk.github.io/mkdocs-material/blog/2021/09/13/search-better-faster-smaller/
+        blog/2023/10/02/sunsetting-gitter-towards-efficient-community-engagement.md: https://squidfunk.github.io/mkdocs-material/blog/2023/10/02/sunsetting-gitter-towards-efficient-community-engagement/
+        blog/2021/12/27/the-past-present-and-future.md: https://squidfunk.github.io/mkdocs-material/blog/2021/12/27/the-past-present-and-future/
+        blog/2024/08/19/how-were-transforming-material-for-mkdocs.md: https://squidfunk.github.io/mkdocs-material/blog/2024/08/19/how-were-transforming-material-for-mkdocs/
+        blog/2025/11/05/zensical.md: https://squidfunk.github.io/mkdocs-material/blog/2025/11/05/zensical/
+        blog/archive/2026.md: https://squidfunk.github.io/mkdocs-material/blog/archive/2026/
+        blog/archive/2025.md: https://squidfunk.github.io/mkdocs-material/blog/archive/2025/
+        blog/archive/2024.md: https://squidfunk.github.io/mkdocs-material/blog/archive/2024/
+        blog/archive/2023.md: https://squidfunk.github.io/mkdocs-material/blog/archive/2023/
+        blog/archive/2022.md: https://squidfunk.github.io/mkdocs-material/blog/archive/2022/
+        blog/archive/2021.md: https://squidfunk.github.io/mkdocs-material/blog/archive/2021/
+        blog/category/general.md: https://squidfunk.github.io/mkdocs-material/blog/category/general/
+        blog/category/build.md: https://squidfunk.github.io/mkdocs-material/blog/category/build/
+        blog/category/performance.md: https://squidfunk.github.io/mkdocs-material/blog/category/performance/
+        blog/category/blog.md: https://squidfunk.github.io/mkdocs-material/blog/category/blog/
+        blog/category/search.md: https://squidfunk.github.io/mkdocs-material/blog/category/search/
+        blog/page/2.md: https://squidfunk.github.io/mkdocs-material/blog/page/2/
 
 # Hooks
 hooks:
@@ -266,5 +296,3 @@ nav:
       - Asking a question: https://github.com/mkdocs-ng/mkdocs-material/discussions
     - Guides:
       - Creating a reproduction: guides/creating-a-reproduction.md
-  - Blog:
-    - blog/index.md

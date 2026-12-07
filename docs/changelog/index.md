@@ -138,7 +138,7 @@ __Changes__:
 - Fixed #8519: Vector accents do not render when using KaTeX
 
   [Zensical]: https://zensical.org
-  [Read the full announcement on our blog]: ../blog/posts/zensical.md
+  [Read the full announcement on our blog]: https://squidfunk.github.io/mkdocs-material/blog/2025/11/05/zensical/
   [projects]: ../plugins/projects.md
   [typeset]: ../plugins/typeset.md
 
