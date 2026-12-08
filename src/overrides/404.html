@@ -1,0 +1,48 @@
+<!--
+  Copyright (c) 2016-2025 Martin Donath <martin.donath@squidfunk.com>
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to
+  deal in the Software without restriction, including without limitation the
+  rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+  sell copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in
+  all copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
+  IN THE SOFTWARE.
+-->
+
+{% extends "main.html" %}
+
+<!-- Page not found, with a way on for readers of removed pages -->
+{% block content %}
+  <h1>404 - Not found</h1>
+  <p>
+    There's no page at this address. If you followed a link to a blog post,
+    this site no longer republishes the Material for MkDocs blog: those posts
+    were written by the Material for MkDocs team before this fork.
+  </p>
+  <p>
+    Wondering whether MkDocs is still maintained, and what to use for an
+    existing site? MkDocs NG answers that, with sources:
+  </p>
+  <p>
+    <a
+      href="https://mkdocs-ng.org/user-guide/is-mkdocs-still-maintained/"
+      class="md-button md-button--primary"
+    >
+      Is MkDocs still maintained?
+    </a>
+    <a href="{{ config.site_url }}getting-started/" class="md-button">
+      Get started with MkDocs NG Material
+    </a>
+  </p>
+{% endblock %}
