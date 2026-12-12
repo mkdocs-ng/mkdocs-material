@@ -25,9 +25,9 @@
     src="https://img.shields.io/pypi/v/mkdocs-ng-material.svg"
     alt="Python Package Index"
   /></a>
-  <a href="https://pypistats.org/packages/mkdocs-ng-material"><img
-    src="https://img.shields.io/pypi/dm/mkdocs-ng-material.svg"
-    alt="Downloads"
+  <a href="https://catalog.mkdocs-ng.org/plugins/mkdocs-ng-material/"><img
+    src="https://catalog.mkdocs-ng.org/badge/mkdocs-ng-material.svg"
+    alt="MkDocs Catalog rank"
   /></a>
 </p>
 
