@@ -106,5 +106,10 @@
   },
   "engines": {
     "node": ">= 18"
+  },
+  "overrides": {
+    "flat-cache": {
+      "rimraf": "^6.1.4"
+    }
   }
 }
