@@ -2,6 +2,23 @@
 
 ## Material for MkDocs
 
+### 9.8.3 <small>December 19, 2026</small> { id="9.8.3" }
+
+!!! warning "Security release"
+
+    Brings in the privacy plugin security fixes of upstream Material for
+    MkDocs 9.8.2 and 9.8.3. We recommend upgrading if you use the privacy
+    plugin.
+
+- Fixed path traversal in the privacy plugin (upstream 9.8.2)
+- The privacy plugin no longer sends credentials from the build user's
+  `.netrc` with asset requests or redirects
+  ([GHSA-pcq3-h289-56q2](https://github.com/squidfunk/mkdocs-material/security/advisories/GHSA-pcq3-h289-56q2))
+- The privacy plugin no longer downloads assets from localhost names or
+  private IP addresses, including through redirects, unless `assets_include`
+  allows them
+  ([GHSA-pfj4-xpx6-c23w](https://github.com/squidfunk/mkdocs-material/security/advisories/GHSA-pfj4-xpx6-c23w))
+
 ### 9.8.2 <small>November 17, 2026</small> { id="9.8.2" }
 
 - The footer's generator notice reads "Made with MkDocs NG Material" instead
