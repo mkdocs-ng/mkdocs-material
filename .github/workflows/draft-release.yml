@@ -79,6 +79,13 @@ jobs:
           fi
 
           if gh release view "$TAG" &>/dev/null; then
+            # A push to main only drafts notes. Never turn a release that
+            # is already published back into a draft.
+            IS_DRAFT=$(gh release view "$TAG" --json isDraft --jq .isDraft)
+            if [[ "$DRAFT" == "true" && "$IS_DRAFT" == "false" ]]; then
+              echo "Release $TAG is already published – leaving it as is"
+              exit 0
+            fi
             echo "Release $TAG exists – editing"
             gh release edit "$TAG" "${ARGS[@]}"
           else
