@@ -13,13 +13,13 @@ Alternatively, if you're running Material for MkDocs from within Docker, use:
 === "Unix, Powershell"
 
     ```
-    docker run --rm -it -v ${PWD}:/docs ghcr.io/mkdocs-ng/mkdocs-material new .
+    docker run --rm -it -v ${PWD}:/docs mkdocs-ng-material new .
     ```
 
 === "Windows (cmd)"
 
     ```
-    docker run --rm -it -v "%cd%":/docs ghcr.io/mkdocs-ng/mkdocs-material new .
+    docker run --rm -it -v "%cd%":/docs mkdocs-ng-material new .
     ```
 
 This will create the following structure:
@@ -213,13 +213,13 @@ If you're running Material for MkDocs from within Docker, use:
 === "Unix, Powershell"
 
     ```
-    docker run --rm -it -p 8000:8000 -v ${PWD}:/docs ghcr.io/mkdocs-ng/mkdocs-material
+    docker run --rm -it -p 8000:8000 -v ${PWD}:/docs mkdocs-ng-material
     ```
 
 === "Windows"
 
     ```
-    docker run --rm -it -p 8000:8000 -v "%cd%":/docs ghcr.io/mkdocs-ng/mkdocs-material
+    docker run --rm -it -p 8000:8000 -v "%cd%":/docs mkdocs-ng-material
     ```
 
 Point your browser to [localhost:8000][live preview] and you should see:
@@ -244,13 +244,13 @@ If you're running Material for MkDocs from within Docker, use:
 === "Unix, Powershell"
 
     ```
-    docker run --rm -it -v ${PWD}:/docs ghcr.io/mkdocs-ng/mkdocs-material build
+    docker run --rm -it -v ${PWD}:/docs mkdocs-ng-material build
     ```
 
 === "Windows"
 
     ```
-    docker run --rm -it -v "%cd%":/docs ghcr.io/mkdocs-ng/mkdocs-material build
+    docker run --rm -it -v "%cd%":/docs mkdocs-ng-material build
     ```
 
 The contents of this directory make up your project documentation. There's no

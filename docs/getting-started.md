@@ -102,21 +102,13 @@ MkDocs on GitHub Pages in a step-by-step guide.
 
 ### with docker
 
-The official [Docker image] is a great way to get up and running in a few
-minutes, as it comes with all dependencies pre-installed. Open up a terminal
-and pull the image with:
+MkDocs NG Material doesn't publish a hosted Docker image, but the repository
+ships a `Dockerfile` that comes with all dependencies pre-installed. Open up a
+terminal and build the image with:
 
-=== "Latest"
-
-    ```
-    docker pull ghcr.io/mkdocs-ng/mkdocs-material
-    ```
-
-=== "9.x"
-
-    ```
-    docker pull ghcr.io/mkdocs-ng/mkdocs-material:9
-    ```
+```
+docker build -t mkdocs-ng-material https://github.com/mkdocs-ng/mkdocs-material.git
+```
 
 The `mkdocs` executable is provided as an entry point and `serve` is the
 default command. If you're not familiar with Docker don't worry, we have you
@@ -127,7 +119,6 @@ The following plugins are bundled with the Docker image:
 - [mkdocs-minify-plugin]
 - [mkdocs-redirects]
 
-  [Docker image]: https://github.com/mkdocs-ng/mkdocs-material/pkgs/container/mkdocs-material
   [mkdocs-minify-plugin]: https://github.com/byrnereese/mkdocs-minify-plugin
   [mkdocs-redirects]: https://github.com/datarobot/mkdocs-redirects
 
@@ -140,12 +131,12 @@ The following plugins are bundled with the Docker image:
 
 ??? question "How to add plugins to the Docker image?"
 
-    Material for MkDocs only bundles selected plugins in order to keep the size
-    of the official image small. If the plugin you want to use is not included,
-    you can add them easily. Create a `Dockerfile` and extend the official image:
+    The image only bundles selected plugins in order to keep its size small.
+    If the plugin you want to use is not included, you can add them easily.
+    Create a `Dockerfile` and extend the image you built:
 
     ``` Dockerfile title="Dockerfile"
-    FROM ghcr.io/mkdocs-ng/mkdocs-material
+    FROM mkdocs-ng-material
     RUN pip install mkdocs-macros-plugin
     RUN pip install mkdocs-glightbox
     ```
@@ -157,7 +148,7 @@ The following plugins are bundled with the Docker image:
     ```
 
     The new image will have additional packages installed and can be used
-    exactly like the official image.
+    exactly like the base image.
 
 ### with git
 

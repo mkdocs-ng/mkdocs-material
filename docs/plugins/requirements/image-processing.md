@@ -98,7 +98,7 @@ The following environments come with a preinstalled version of [Cairo Graphics]:
   [installation guide]: https://www.cairographics.org/download/
   [MSYS2]: https://www.msys2.org/
   [UCRT64]: https://www.msys2.org/docs/environments/
-  [Docker image]: https://hub.docker.com/r/mkdocs-ng/mkdocs-material/
+  [Docker image]: ../../getting-started.md#with-docker
   [GitHub Actions]: ../../publishing-your-site.md#with-github-actions
 
 ### pngquant
